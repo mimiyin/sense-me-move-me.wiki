@@ -7,3 +7,7 @@ In this class, we are going to move out of the [p5 Web Editor](http://alpha.edit
 3. To open projects in atom, launch the app and go to *File>>Open...*
 4. To run your project, go to *Packages>>Live Server* and pick a port.
 
+We're going to customize the keyboard shortcut for auto-formatting your code so that it is the same as Processing.
+1. Go to *Atom>>Keymap...*
+2. At the bottom of the keymap.cson file that pops open, change the keymap for 'atom-beautify:beautify-editor' to *cmd-t*.
+
