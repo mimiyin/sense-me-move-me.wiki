@@ -1,8 +1,35 @@
-# Week 1: Introduction
+# Current Assignment
+
+## Week 1: Introduction
    * Follow the directions here to set up the [Atom editor](https://github.com/mimiyin/sense-me-move-me/wiki/Atom).
       * Yes, you need a desktop editor. 
       * No we are not using the p5 Desktop editor.
       * No we are not using Brackets.
    * You have commenting rights on the Workbook and are encouraged to leave questions for me.
-   * Complete the exercises for Chapter 1 on paper. I will collect them next week. 
-      * We covered the content in Chapter 0 in class. It's there for you to review.
+   * Complete the exercises for sections **1.0 - 1.3 of Chapter 1** of the Workbook.
+      * Print it out.
+      * Do it **ON PAPER**. I will collect them next week. 
+      * You can skip the exercises labeled: [Do In Class].
+      * It's up to you if you want to do the exercises labeled: [Take It Further]
+   * We covered the content in Chapter 0 in class. It's there for you to review.
+
+***
+
+# Future Assignments
+## Week 2: Pathways + Kinect
+   * Complete sections **1.4 - 1.5 of Chapter 1** of the Workbook.
+   * Meet as a group to get started on your first "Study in Pathways" assignment.
+
+## Week 3: Pathways
+   * Create an interactive experience that gets all of us to move along new and unusual pathways.
+   * It can but doesn't have to involve any sensors.
+   * Provide a diagram of your interactive experience in the spirit of the "light source" diagram from Week 1.
+   * Post a link to a short blog post about your piece and the diagram below.
+
+#### Post your link
+   * [Team 1: Name, Name, Name](http:example.com)
+
+***
+***
+
+# Past Assignments
