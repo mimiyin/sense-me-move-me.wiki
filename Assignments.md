@@ -11,6 +11,7 @@
       * Do it **ON PAPER**. I will collect them next week. 
       * You can skip the exercises labeled: [Do In Class].
       * It's up to you if you want to do the exercises labeled: [Take It Further]
+      * Drop your code for the exercises labeled: **Code** and **Create** in **Google Drive >> SMMM16-Class >> Assignments >> Week 01**
    * We covered the content in Chapter 0 in class. It's there for you to review.
 
 ***
