@@ -19,7 +19,7 @@
 # Future Assignments
 ## Week 2: Pathways + Kinect
    * Complete sections **1.4 - 1.5 of Chapter 1** of the Workbook.
-   * Meet as a group to get started on your first "Study in Pathways" assignment.
+   * Meet as a group to get started on your first "Study in Pathways" assignment. Be prepared to talk about what you're planning to do for your Pathways "Study."
 
 ## Week 3: Pathways
    * Create an interactive experience that gets all of us to move along new and unusual pathways.
