@@ -5,7 +5,7 @@
       * Yes, you need a desktop editor. 
       * No we are not using the p5 Desktop editor.
       * No we are not using Brackets.
-   * You have commenting rights on the Workbook and are encouraged to leave questions for me.
+   * You have commenting rights on the Workbook, so leave questions for me!
    * Complete the exercises for sections **1.0 - 1.3 of Chapter 1** of the Workbook.
       * Print it out.
          * Do it **on paper** (!) I will collect them next week. 
