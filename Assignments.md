@@ -5,7 +5,7 @@
    * Complete the exercises for sections **1.0 - 1.3 of Chapter 1** of the Workbook.
       * Print it out.
          * Do it **on paper** (!) I will collect them next week. 
-         * Skip the exercises labeled: **[Do In Class]**.
+         * Skip the exercises labeled: **[In-Class]**.
          * It's up to you if you want to do the exercises labeled: **[Take It Further]**
       * Drop your code for the exercises labeled: **Code** and **Create** in *Google Drive >> SMMM16-Class >> Assignments >> Week 01*
    * We covered the content in Chapter 0 in class (mostly). It's there for you to review.
