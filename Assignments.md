@@ -1,10 +1,6 @@
 # Current Assignment
 
 ## Week 1: Introduction
-   * Follow the directions here to set up the [Atom editor](https://github.com/mimiyin/sense-me-move-me/wiki/Atom).
-      * Yes, you need a desktop editor. 
-      * No we are not using the p5 Desktop editor.
-      * No we are not using Brackets.
    * You have commenting rights on the Workbook, so leave questions for me!
    * Complete the exercises for sections **1.0 - 1.3 of Chapter 1** of the Workbook.
       * Print it out.
@@ -18,6 +14,10 @@
 
 # Future Assignments
 ## Week 2: Pathways + Kinect
+   * Follow the directions here to set up the [Atom editor](https://github.com/mimiyin/sense-me-move-me/wiki/Atom).
+      * Yes, you need a desktop editor. 
+      * No we are not using the p5 Desktop editor.
+      * No we are not using Brackets.
    * Complete sections **1.4 - 1.5 of Chapter 1** of the Workbook.
    * Meet as a group to get started on your first "Study in Pathways" assignment. Be prepared to talk about what you're planning to do in class the following week.
 
