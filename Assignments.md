@@ -11,6 +11,7 @@
       * [Noisy Pathways with Controls](http://alpha.editor.p5js.org/mimi/sketches/HJtPbXYwe)
    * Complete sections **1.4 - 1.5 of Chapter 1** of the Workbook.
    * Meet as a group to get started on your first "Study in Pathways" assignment. Talk. Move. Diagram! Be prepared to talk about what you're planning to do in class the following week.
+
 ***
 
 # Future Assignments
