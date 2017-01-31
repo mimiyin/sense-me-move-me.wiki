@@ -9,10 +9,8 @@
       * [Random Pathways with Controls](http://alpha.editor.p5js.org/mimi/sketches/HJMvpbYPg)
       * [Graphing Noise](http://alpha.editor.p5js.org/mimi/sketches/rk7iGGTIg)
       * [Noisy Pathways with Controls](http://alpha.editor.p5js.org/mimi/sketches/HJtPbXYwe)
-   * Follow the directions here to set up the [Atom editor](https://github.com/mimiyin/sense-me-move-me/wiki/Atom).
    * Complete sections **1.4 - 1.5 of Chapter 1** of the Workbook.
-   * Meet as a group to get started on your first "Study in Pathways" assignment. Be prepared to talk about what you're planning to do in class the following week.
-
+   * Meet as a group to get started on your first "Study in Pathways" assignment. Talk. Move. Diagram! Be prepared to talk about what you're planning to do in class the following week.
 ***
 
 # Future Assignments
@@ -22,7 +20,7 @@
    * It can but doesn't have to involve any sensors.
    * Provide a diagram of your interactive experience in the spirit of the "light source" diagram from Week 1.
    * Post a link to a short blog post about your piece and the diagram below.
-
+   * Follow the directions here to set up the [Atom editor](https://github.com/mimiyin/sense-me-move-me/wiki/Atom).
 #### Post your link
    * [Team 1: Name, Name, Name](http:example.com)
 
