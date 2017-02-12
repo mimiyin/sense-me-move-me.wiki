@@ -32,6 +32,7 @@
          * AFTER should be what actually happened in class.
       * Post a link to a blog post about your post-mortem discussion. Include documentation from class.
    * Complete Chapter 2 of the Workbook up until, but not including the section labeled "Distort the Silhouette."
+   * Don't forget to bring in your clothes!
 
 #### Post your link
    * [Team 1: Name, Name, Name](http:example.com)
