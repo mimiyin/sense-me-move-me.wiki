@@ -14,9 +14,24 @@
 # Future Assignments
 
 ## Week 4: Shape
-   * Document your Pathways Study
-      * Provide a diagram of your interactive experience in the spirit of the "light source" diagram from Week 1.
-      * Post a link to a short blog post about your piece and the diagram below. Include documentation from class.
+   * Conduct a Post-Mortem of your Pathways Study: Due Friday Feb 17!!!
+      * Meet as a group this week to discuss and answer the following questions:
+         * What pathways did you see? 
+            * Which ones did you predict and design for?
+            * Which were surprises? 
+         * What design choices did you make to influence the pathways people would take?
+         * What other choices could you have tried? How would the results have been different?
+         * What choices didn't you make
+         * What did people feel interacting with your piece? What was the delta between what you intended and what happened?
+         * How could you redesign your code to be more flexible?
+            * Any hard-coded numbers that could be variables?
+            * Any number relationships that could be defined as ratio relationships?
+            * Any duplicate code that could have been turned into functions?
+      * Provide BEFORE and AFTER diagrams of your piece in the spirit of the "light source" diagram from Week 1.
+         * BEFORE should be the design you intended.
+         * AFTER should be what actually happened in class.
+      * Post a link to a blog post about your post-mortem discussion. Include documentation from class.
+   * Complete Chapter 2 of the Workbook up until, but not including the section labeled "Distort the Silhouette."
 
 #### Post your link
    * [Team 1: Name, Name, Name](http:example.com)
