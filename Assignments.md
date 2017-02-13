@@ -1,19 +1,5 @@
 # Current Assignment
-## Week 3: Pathways
-   * Links from Class:
-      * [Circular Pathways + Controls](http://alpha.editor.p5js.org/mimi/sketches/B10ry1xOl)
-      * [Kinectron Server + Kinectron p5 Library](https://github.com/lisajamhoury/kinectron)
-      * [Kinect Skeleton - Selected Joint](http://alpha.editor.p5js.org/mimi/sketches/rJ1onqCUe)
-      * [Kinect Skeleton - Drawing Lines](http://alpha.editor.p5js.org/mimi/sketches/By54XFzOe)
-      * [Kinect Skeleton - Drawing a Trail](http://alpha.editor.p5js.org/mimi/sketches/B1CkKHHul)
-   * Create a "Study" of Pathways in the form of an interactive experience that gets all of us to move along new and unusual pathways. It can but doesn't have to involve any sensors.
-
-
-***
-
-# Future Assignments
-
-## Week 4: Shape
+## Week 4: Pathways Studies
    * Conduct a Post-Mortem of your Pathways Study: Due Friday Feb 17!!!
       * Meet as a group this week to discuss and answer the following questions:
          * What pathways did you see? 
@@ -21,11 +7,7 @@
             * Which were surprises? 
          * What design choices did you make to influence the pathways people would take?
          * What choices were not made? left to chance?
-         * What did people feel interacting with your piece? What was the delta between what you intended and what happened?
-         * How could you redesign your code to be more flexible?
-            * Any hard-coded numbers that could be variables?
-            * Any number relationships that could be defined as ratio relationships?
-            * Any duplicate code that could have been turned into functions?
+         * What did people feel interacting with your piece? How big was the difference between what you intended and what actually happened?
       * Provide BEFORE and AFTER diagrams of your piece in the spirit of the "light source" diagram from Week 1.
          * BEFORE should be the design you intended.
          * AFTER should be what actually happened in class.
@@ -37,6 +19,11 @@
 
 #### Post your link
    * [Team 1: Name, Name, Name](http:example.com)
+
+***
+
+# Future Assignments
+
 
 ***
 ***
@@ -63,3 +50,12 @@
       * [Noisy Pathways with Controls](http://alpha.editor.p5js.org/mimi/sketches/HJtPbXYwe)
    * Complete sections **1.4 - 1.5 of Chapter 1** of the Workbook.
    * Meet as a group to get started on your first "Study in Pathways" assignment. Talk. Move. Diagram! Be prepared to talk about what you're planning to do in class the following week.
+
+## Week 3: Pathways
+   * Links from Class:
+      * [Circular Pathways + Controls](http://alpha.editor.p5js.org/mimi/sketches/B10ry1xOl)
+      * [Kinectron Server + Kinectron p5 Library](https://github.com/lisajamhoury/kinectron)
+      * [Kinect Skeleton - Selected Joint](http://alpha.editor.p5js.org/mimi/sketches/rJ1onqCUe)
+      * [Kinect Skeleton - Drawing Lines](http://alpha.editor.p5js.org/mimi/sketches/By54XFzOe)
+      * [Kinect Skeleton - Drawing a Trail](http://alpha.editor.p5js.org/mimi/sketches/B1CkKHHul)
+   * Create a "Study" of Pathways in the form of an interactive experience that gets all of us to move along new and unusual pathways. It can but doesn't have to involve any sensors.
