@@ -20,8 +20,7 @@
             * Which ones did you predict and design for?
             * Which were surprises? 
          * What design choices did you make to influence the pathways people would take?
-         * What other choices could you have tried? How would the results have been different?
-         * What choices didn't you make? How could you have directed how people moved even more?
+         * What choices were not made? left to chance?
          * What did people feel interacting with your piece? What was the delta between what you intended and what happened?
          * How could you redesign your code to be more flexible?
             * Any hard-coded numbers that could be variables?
