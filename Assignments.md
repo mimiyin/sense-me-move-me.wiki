@@ -1,6 +1,7 @@
 # Current Assignment
 ## Week 4: Pathways Studies
    * Conduct a Post-Mortem of your Pathways Study: Due Friday Feb 17!!!
+      * Focus on what worked, not what didn't work.  
       * Meet as a group this week to discuss and answer the following questions:
          * What pathways did you see? 
             * Which ones did you predict and design for?
