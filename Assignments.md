@@ -12,7 +12,7 @@
       * Provide BEFORE and AFTER diagrams of your piece in the spirit of the "light source" diagram from Week 1.
          * BEFORE should be the design you intended.
          * AFTER should be what actually happened in class.
-      * Post a link to a blog post about your post-mortem discussion. Include documentation from class.
+      * Post a link to a blog post about your post-mortem discussion. Include documentation from class. And a link to your code!
    * Complete Chapter 2 of the Workbook up until, but not including the section labeled "Distort the Silhouette."
       * Don't worry about the code examples just yet.
       * Ignore [In-Class] and [Later] questions.
