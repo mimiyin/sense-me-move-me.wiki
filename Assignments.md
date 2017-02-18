@@ -20,6 +20,7 @@
 
 #### Post your link
    * [Team 1: Adi, Danni, Yuqiao](http://www.yuqiaoq.com/2017/02/17/smme-first-kinect-wave/,)
+   * [Team 2: Elizabeth, Tiri](http://xxx.tiri.xxx/smmm-pathway-study/)
 
 ***
 
