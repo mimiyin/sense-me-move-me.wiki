@@ -19,7 +19,7 @@
    * Don't forget to bring in your clothes!
 
 #### Post your link
-   * [Team 1: Name, Name, Name](http:example.com)
+   * [Team 1: Adi, Danni, Yuqiao](http://www.yuqiaoq.com/2017/02/17/smme-first-kinect-wave/,)
 
 ***
 
