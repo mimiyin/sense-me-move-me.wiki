@@ -21,7 +21,7 @@
 #### Post your link
    * Team 1: [Adi], [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/), [Yuqiao](http://www.yuqiaoq.com/2017/02/17/smme-first-kinect-wave/)
    * [Team 2: Elizabeth, Tiri](http://xxx.tiri.xxx/smmm-pathway-study/)
-   * Team 3: [Chloe](url), [Ji Young](http://www.jiyoungchun.com/2017/02/13/sense-me-move-me-pathway-study/), [Stephanie](http://anotheridea.co/2017/02/17/pathways-post-presentation/)
+   * Team 3: [Chloe](http://itp.cgao.me/itp/smmm/2017/02/17/SMMM-week3.html), [Ji Young](http://www.jiyoungchun.com/2017/02/13/sense-me-move-me-pathway-study/), [Stephanie](http://anotheridea.co/2017/02/17/pathways-post-presentation/)
 
 ***
 
