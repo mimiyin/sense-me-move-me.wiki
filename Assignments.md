@@ -29,7 +29,13 @@
 ***
 
 # Future Assignments
-
+## Week 5: The Architecture of the Body
+   * Create a new body structure in code using the Kinect Skeleton.
+   * Play around with it enough to know what's interesting about it.
+      * What have you changed about the body's structure? (e.g. orientation, symmetry, center of gravity)
+      * eg. Do you find yourself doing certain things to compensate for the change? (e.g. standing on one leg, bending over?)
+      * eg. What do you have to do to get your body back to it's "normal" structure?
+   * Complete Chapter 2 of the Workbook
 
 ***
 ***
