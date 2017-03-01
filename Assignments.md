@@ -1,41 +1,26 @@
 # Current Assignment
-## Week 4: Pathways Studies
-   * Conduct a Post-Mortem of your Pathways Study: Due Friday Feb 17!!!
-      * Focus on what worked, not what didn't work.  
-      * Meet as a group this week to discuss and answer the following questions:
-         * What pathways did you see? 
-            * Which ones did you predict and design for?
-            * Which were surprises? 
-         * What design choices did you make to influence the pathways people would take?
-         * What choices were not made? left to chance?
-         * What did people feel interacting with your piece? How big was the difference between what you intended and what actually happened?
-      * Provide BEFORE and AFTER diagrams of your piece in the spirit of the "light source" diagram from Week 1.
-         * BEFORE should be the design you intended.
-         * AFTER should be what actually happened in class.
-      * Post a link to a blog post about your post-mortem discussion. Include documentation from class. And a link to your code!
-   * Complete Chapter 2 of the Workbook up until, but not including the section labeled "Distort the Silhouette."
-      * Don't worry about the code examples just yet.
-      * Ignore [In-Class] and [Later] questions.
-   * Don't forget to bring in your clothes!
-
-#### Post your link
-   * Team 1: [Adi] (http://www.adiwiedersheim.com/2017/02/23/post-mortem-sensememoveme/), [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/), [Yuqiao](http://www.yuqiaoq.com/2017/02/17/smme-first-kinect-wave/)
-   * Team 2: [Tiri](http://xxx.tiri.xxx/smmm-pathway-study/), [Elizabeth](http://www.elizabethwhiteitp.com/sense-me-move-me/)
-   * Team 3: [Chloe](http://itp.cgao.me/itp/smmm/2017/02/17/SMMM-week3.html), [Ji Young](http://www.jiyoungchun.com/2017/02/13/sense-me-move-me-pathway-study/), [Stephanie](http://anotheridea.co/2017/02/17/pathways-post-presentation/)
-   * Team 4: [Sebastian](http://www.adorevolution.com/itp?tag=smmm), [David](), [Jade](http://www.jingfei-lin.com/2017/02/19/study-of-pathways-post-mortem/)
-   * Team 5: [Corbin] (https://corbinordelforever.wordpress.com/2017/02/21/star-catcher-a-post-mortem-pathways-study/)
-   * Team 6: [Daniella](http://www.0oda.com/project0-postmortem/)
-
-***
-
-# Future Assignments
 ## Week 5: The Architecture of the Body
+   * Links from Class
+      * [Multiple Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
+      * [XYZT Installations @BAM](https://vimeo.com/130690760)
+      * [Skeleton Stormscape](http://alpha.editor.p5js.org/mimi/sketches/ByHWC8Ecx)
+      * [Skeleton Wordscape](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
+      * [Drawing Vertex Shapes with a Mouse](http://alpha.editor.p5js.org/mimi/sketches/rkjX5DmYl)
+      * [Skeleton Bones](http://alpha.editor.p5js.org/mimi/sketches/HJKL9Gfte)
+      * [Skeleton 2D Shapes](http://alpha.editor.p5js.org/mimi/sketches/Hk59qfMKg)
+      * [Skeleton 3D Shapes](http://alpha.editor.p5js.org/mimi/sketches/rkW2cMfKg)
+      * [Reference page for p5.Vector](http://p5js.org/reference/#/p5.Vector)
+      * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
    * Create a new body structure in code using the Kinect Skeleton.
    * Play around with it enough to know what's interesting about it.
       * What have you changed about the body's structure? (e.g. orientation, symmetry, center of gravity)
       * eg. Do you find yourself doing certain things to compensate for the change? (e.g. standing on one leg, bending over?)
       * eg. What do you have to do to get your body back to it's "normal" structure?
    * Complete Chapter 2 of the Workbook
+
+***
+
+# Future Assignments
 
 ***
 ***
@@ -71,3 +56,30 @@
       * [Kinect Skeleton - Drawing Lines](http://alpha.editor.p5js.org/mimi/sketches/By54XFzOe)
       * [Kinect Skeleton - Drawing a Trail](http://alpha.editor.p5js.org/mimi/sketches/B1CkKHHul)
    * Create a "Study" of Pathways in the form of an interactive experience that gets all of us to move along new and unusual pathways. It can but doesn't have to involve any sensors.
+
+## Week 4: Pathways Studies
+   * Conduct a Post-Mortem of your Pathways Study: Due Friday Feb 17!!!
+      * Focus on what worked, not what didn't work.  
+      * Meet as a group this week to discuss and answer the following questions:
+         * What pathways did you see? 
+            * Which ones did you predict and design for?
+            * Which were surprises? 
+         * What design choices did you make to influence the pathways people would take?
+         * What choices were not made? left to chance?
+         * What did people feel interacting with your piece? How big was the difference between what you intended and what actually happened?
+      * Provide BEFORE and AFTER diagrams of your piece in the spirit of the "light source" diagram from Week 1.
+         * BEFORE should be the design you intended.
+         * AFTER should be what actually happened in class.
+      * Post a link to a blog post about your post-mortem discussion. Include documentation from class. And a link to your code!
+   * Complete Chapter 2 of the Workbook up until, but not including the section labeled "Distort the Silhouette."
+      * Don't worry about the code examples just yet.
+      * Ignore [In-Class] and [Later] questions.
+   * Don't forget to bring in your clothes!
+
+#### Post your link
+   * Team 1: [Adi] (http://www.adiwiedersheim.com/2017/02/23/post-mortem-sensememoveme/), [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/), [Yuqiao](http://www.yuqiaoq.com/2017/02/17/smme-first-kinect-wave/)
+   * Team 2: [Tiri](http://xxx.tiri.xxx/smmm-pathway-study/), [Elizabeth](http://www.elizabethwhiteitp.com/sense-me-move-me/)
+   * Team 3: [Chloe](http://itp.cgao.me/itp/smmm/2017/02/17/SMMM-week3.html), [Ji Young](http://www.jiyoungchun.com/2017/02/13/sense-me-move-me-pathway-study/), [Stephanie](http://anotheridea.co/2017/02/17/pathways-post-presentation/)
+   * Team 4: [Sebastian](http://www.adorevolution.com/itp?tag=smmm), [David](), [Jade](http://www.jingfei-lin.com/2017/02/19/study-of-pathways-post-mortem/)
+   * Team 5: [Corbin] (https://corbinordelforever.wordpress.com/2017/02/21/star-catcher-a-post-mortem-pathways-study/)
+   * Team 6: [Daniella](http://www.0oda.com/project0-postmortem/)
