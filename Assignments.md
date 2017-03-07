@@ -1,4 +1,22 @@
 # Current Assignment
+## Week 6: The Substance of the Body
+   * Links from Class
+      * Processing Resources
+         * [Processing --> p5 Tutorial](https://github.com/processing/p5.js/wiki/Processing-transition)
+         * [Download Processing](https://processing.org/download/?processing)
+         * [Processing Reference](https://processing.org/reference/)
+      * [Code Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/02_body) including:
+         * [Moving Bezier in p5](http://alpha.editor.p5js.org/mimi/sketches/Hkbojc0Ie)
+         * Contours (PC)
+         * Silhouette (PC)
+         * DepthMap (PC + Mac)
+         * ClosestPoint (PC + Mac)
+         * Slitscan (Works on both)
+      * [Demo of Kinect SDK](https://www.youtube.com/watch?v=ziXflemQr3A)
+      * [Explanation of Time-of-flight Depth Sensor](http://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
+      * [Videos from BAM Teknopolis](https://photos.google.com/share/AF1QipMpVICkZhxqbVj7GsyK1ompRBhIWCcVI-eno_8DPraFFfIir100LrdSVdBGcF-pMg?key=VGlwUjJ0cmVubFV1SEQxeEdlT3hCVDNFUDhwX0FR)
+   * Pick a substance to fill up the body. Visualize that body using contours, silhouettes, depth map or good-old-fashioned RGB camera pixel manipulation.
+
 ## Week 5: The Architecture of the Body
    * Links from Class
       * [Multiple Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
