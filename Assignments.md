@@ -1,7 +1,9 @@
 # Current Assignment
 ## Week 6: The Substance of the Body
-   * **Assignment:** Pick a substance to fill up the body. Visualize that body using contours, silhouettes, depth map or good-old-fashioned RGB camera pixel manipulation.
-   * Links from Class
+   * **Assignment** 
+      * Pick a substance to fill up the body. 
+      * Visualize that body using contours, silhouettes, depth map or good-old-fashioned RGB camera pixel manipulation.
+   * **Links from Class**
       * Processing Resources
          * [Processing --> p5 Tutorial](https://github.com/processing/p5.js/wiki/Processing-transition)
          * [Download Processing](https://processing.org/download/?processing)
