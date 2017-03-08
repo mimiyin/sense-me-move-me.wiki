@@ -10,6 +10,7 @@
          * [Processing Reference](https://processing.org/reference/)
          * [Learning Processing Book](https://getit.library.nyu.edu/go/9419348) - Must be @NYU to access online version.
             * Read Chapter 9 about arrays and Chapter 23-2 on ArrayLists
+         * [Learning Processing Videos](http://learningprocessing.com/videos/)
       * [Code Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/02_body) including:
          * [Moving Bezier in p5](http://alpha.editor.p5js.org/mimi/sketches/Hkbojc0Ie)
          * Contours (PC)
