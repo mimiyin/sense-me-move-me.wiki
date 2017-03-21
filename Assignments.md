@@ -1,11 +1,15 @@
 # Current Assignment
 ## Week 7: Documentation
-   * Please post your group's notes and documentation from class below.
+   * Post your group's notes and documentation from class below.
       * Manning, Stephanie, Ji, Akmyrat
       * Chloe, Jade, Corbin
       * Elizabeth, Tiri, Sebastian
       * Danni, Yuhan, Qiao
    * Complete up to and including Section 2.3 of the Workbook on 2D Spaces. (Don't do Terrains yet.)
+   * Links from Class
+      * [Perception Neuron](https://neuronmocap.com/)
+      * [Rokoko Smartsuit](https://www.rokoko.com) (alternative to Perception Neuron)
+      * [Notch](https://wearnotch.com/) (mocap suit using mobile-device)
 
 
 ***
