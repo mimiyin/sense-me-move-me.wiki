@@ -1,45 +1,12 @@
 # Current Assignment
-## Week 6: The Substance of the Body
-   * **Assignment** 
-      * Pick a substance to fill up the body. 
-      * Visualize that body using contours, silhouettes, depth map or good-old-fashioned RGB camera pixel manipulation.
-   * **Links from Class**
-      * Processing Resources
-         * [Processing --> p5 Tutorial](https://github.com/processing/p5.js/wiki/Processing-transition)
-         * [Download Processing](https://processing.org/download/?processing)
-         * [Processing Reference](https://processing.org/reference/)
-         * [Learning Processing Book](https://getit.library.nyu.edu/go/9419348) - Must be @NYU to access online version.
-            * Read Chapter 9 about arrays and Chapter 23-2 on ArrayLists
-         * [Learning Processing Videos](http://learningprocessing.com/videos/)
-      * [Code Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/02_body) including:
-         * [Moving Bezier in p5](http://alpha.editor.p5js.org/mimi/sketches/Hkbojc0Ie)
-         * Contours (PC)
-         * Silhouette (PC)
-         * DepthMap (PC + Mac)
-         * ClosestPoint (PC + Mac)
-         * Slitscan (Works on both)
-      * [Demo of Kinect SDK](https://www.youtube.com/watch?v=ziXflemQr3A)
-      * [Explanation of Time-of-flight Depth Sensor](http://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
-      * [Videos from BAM Teknopolis](https://photos.google.com/share/AF1QipMpVICkZhxqbVj7GsyK1ompRBhIWCcVI-eno_8DPraFFfIir100LrdSVdBGcF-pMg?key=VGlwUjJ0cmVubFV1SEQxeEdlT3hCVDNFUDhwX0FR)
+## Week 7: Documentation
+   * Please post your group's notes and documentation from class below.
+      * Manning, Stephanie, Ji, Akmyrat
+      * Chloe, Jade, Corbin
+      * Elizabeth, Tiri, Sebastian
+      * Danni, Yuhan, Qiao
+   * Complete up to and including Section 2.3 of the Workbook on 2D Spaces. (Don't do Terrains yet.)
 
-## Week 5: The Architecture of the Body
-   * Links from Class
-      * [Multiple Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
-      * [XYZT Installations @BAM](https://vimeo.com/130690760)
-      * [Skeleton Stormscape](http://alpha.editor.p5js.org/mimi/sketches/ByHWC8Ecx)
-      * [Skeleton Wordscape](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
-      * [Drawing Vertex Shapes with a Mouse](http://alpha.editor.p5js.org/mimi/sketches/rkjX5DmYl)
-      * [Skeleton Bones](http://alpha.editor.p5js.org/mimi/sketches/HJKL9Gfte)
-      * [Skeleton 2D Shapes](http://alpha.editor.p5js.org/mimi/sketches/Hk59qfMKg)
-      * [Skeleton 3D Shapes](http://alpha.editor.p5js.org/mimi/sketches/rkW2cMfKg)
-      * [Reference page for p5.Vector](http://p5js.org/reference/#/p5.Vector)
-      * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
-   * Create a new body structure in code using the Kinect Skeleton.
-   * Play around with it enough to know what's interesting about it.
-      * What have you changed about the body's structure? (e.g. orientation, symmetry, center of gravity)
-      * eg. Do you find yourself doing certain things to compensate for the change? (e.g. standing on one leg, bending over?)
-      * eg. What do you have to do to get your body back to it's "normal" structure?
-   * Complete Chapter 2 of the Workbook
 
 ***
 
@@ -106,3 +73,45 @@
    * Team 4: [Sebastian](http://www.adorevolution.com/itp?tag=smmm), [David](), [Jade](http://www.jingfei-lin.com/2017/02/19/study-of-pathways-post-mortem/)
    * Team 5: [Corbin] (https://corbinordelforever.wordpress.com/2017/02/21/star-catcher-a-post-mortem-pathways-study/)
    * Team 6: [Daniella](http://www.0oda.com/project0-postmortem/)
+
+## Week 5: The Architecture of the Body
+   * Links from Class
+      * [Multiple Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
+      * [XYZT Installations @BAM](https://vimeo.com/130690760)
+      * [Skeleton Stormscape](http://alpha.editor.p5js.org/mimi/sketches/ByHWC8Ecx)
+      * [Skeleton Wordscape](http://alpha.editor.p5js.org/mimi/sketches/Skr1DwEqg)
+      * [Drawing Vertex Shapes with a Mouse](http://alpha.editor.p5js.org/mimi/sketches/rkjX5DmYl)
+      * [Skeleton Bones](http://alpha.editor.p5js.org/mimi/sketches/HJKL9Gfte)
+      * [Skeleton 2D Shapes](http://alpha.editor.p5js.org/mimi/sketches/Hk59qfMKg)
+      * [Skeleton 3D Shapes](http://alpha.editor.p5js.org/mimi/sketches/rkW2cMfKg)
+      * [Reference page for p5.Vector](http://p5js.org/reference/#/p5.Vector)
+      * [WEBGL Tutorial](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
+   * Create a new body structure in code using the Kinect Skeleton.
+   * Play around with it enough to know what's interesting about it.
+      * What have you changed about the body's structure? (e.g. orientation, symmetry, center of gravity)
+      * eg. Do you find yourself doing certain things to compensate for the change? (e.g. standing on one leg, bending over?)
+      * eg. What do you have to do to get your body back to it's "normal" structure?
+   * Complete Chapter 2 of the Workbook
+
+## Week 6: The Substance of the Body
+   * **Assignment** 
+      * Pick a substance to fill up the body. 
+      * Visualize that body using contours, silhouettes, depth map or good-old-fashioned RGB camera pixel manipulation.
+   * **Links from Class**
+      * Processing Resources
+         * [Processing --> p5 Tutorial](https://github.com/processing/p5.js/wiki/Processing-transition)
+         * [Download Processing](https://processing.org/download/?processing)
+         * [Processing Reference](https://processing.org/reference/)
+         * [Learning Processing Book](https://getit.library.nyu.edu/go/9419348) - Must be @NYU to access online version.
+            * Read Chapter 9 about arrays and Chapter 23-2 on ArrayLists
+         * [Learning Processing Videos](http://learningprocessing.com/videos/)
+      * [Code Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/02_body) including:
+         * [Moving Bezier in p5](http://alpha.editor.p5js.org/mimi/sketches/Hkbojc0Ie)
+         * Contours (PC)
+         * Silhouette (PC)
+         * DepthMap (PC + Mac)
+         * ClosestPoint (PC + Mac)
+         * Slitscan (Works on both)
+      * [Demo of Kinect SDK](https://www.youtube.com/watch?v=ziXflemQr3A)
+      * [Explanation of Time-of-flight Depth Sensor](http://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
+      * [Videos from BAM Teknopolis](https://photos.google.com/share/AF1QipMpVICkZhxqbVj7GsyK1ompRBhIWCcVI-eno_8DPraFFfIir100LrdSVdBGcF-pMg?key=VGlwUjJ0cmVubFV1SEQxeEdlT3hCVDNFUDhwX0FR)
