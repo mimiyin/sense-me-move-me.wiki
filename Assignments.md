@@ -3,7 +3,7 @@
    * Post your group's notes and documentation from class below.
       * Manning, Stephanie, Ji, Akmyrat
       * Chloe, Jade, Corbin
-      * Elizabeth, [Tiri](http://xxx.tiri.xxx/sense-me-move-me-kinect-user-test/), Sebastian
+      * [Elizabeth](http://www.elizabethwhiteitp.com/sense-me-move-me/), [Tiri](http://xxx.tiri.xxx/sense-me-move-me-kinect-user-test/), Sebastian
       * Danni, Yuhan, Qiao
    * Complete up to and including Section 2.3 of the Workbook on 2D Spaces. (Don't do Terrains yet.)
    * Links from Class
