@@ -4,7 +4,7 @@
       * Manning, Stephanie, Ji, Akmyrat
       * Chloe, Jade, Corbin
       * [Elizabeth](http://www.elizabethwhiteitp.com/sense-me-move-me/), [Tiri](http://xxx.tiri.xxx/sense-me-move-me-kinect-user-test/), Sebastian
-      * [Danni](http://www.dannihuang.com/2017/03/26/sense-me-move-me-week-8/), Yuhan(http://www.yuhanzhang.com/sense-me-move-me/), [Qiao](http://www.yuqiaoq.com/2017/03/27/smmm_-body-architecture/)
+      * [Danni](http://www.dannihuang.com/2017/03/26/sense-me-move-me-week-8/), [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/), [Qiao](http://www.yuqiaoq.com/2017/03/27/smmm_-body-architecture/)
    * Complete up to and including Section 2.3 of the Workbook on 2D Spaces. (Don't do Terrains yet.)
    * Links from Class
       * [Perception Neuron](https://neuronmocap.com/)
