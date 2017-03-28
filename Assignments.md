@@ -10,7 +10,6 @@
          * How will it change? How do you expect people to interact with it?
          * Think about what feelings you want the space to evoke/provoke in your audience.     
          * (Each person should design a space even if you're working in a group.)
-      
    * Post a link to your design
       * Adi
       * Akmyrat
@@ -29,7 +28,6 @@
       * Tiri
       * Yuhan
       * Qiao
-    
    * Links from Class:
       * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
       * [Changing Divisions of Space](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
