@@ -1,6 +1,34 @@
 # Current Assignment
 
 ## Week 8: 2D Space
+   * Assignment:
+      * Complete the rest of Chapter 3 of the Workbook
+      * Start thinking about your final project. Who do you want to work with?
+      * Design a 2D space for your final project. Diagram it. Post a link to your design below. 
+         * Think about the parameters of space. (Proportion, scale, positive/negative space, etc.)
+         * Think about the liminal space.
+         * Think about what feelings you want the space to evoke/provoke in your audience.     
+         * (Each person should design a space even if you're working in a group.)
+      
+   * Post a link to your design
+      * Adi
+      * Akmyrat
+      * Chloe
+      * Corbin
+      * Daniella
+      * Danni
+      * Elizabeth
+      * Ji
+      * Jade
+      * David
+      * Manning
+      * Nouf
+      * Sebastian
+      * Stephanie
+      * Tiri
+      * Yuhan
+      * Qiao
+    
    * Links from Class:
       * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
       * [Changing Divisions of Space](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
