@@ -1,6 +1,21 @@
 # Current Assignment
 
-
+## Week 8: 2D Space
+   * Links from Class:
+      * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
+      * [Changing Divisions of Space](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+      * [Growing Circle](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+      * Additional Examples we didn't try:
+         * [Moving Bisection](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+         * [Moving Trisection](http://alpha.editor.p5js.org/mimi/sketches/rycu4bDoe)
+         * [Rotating Triangle](http://alpha.editor.p5js.org/mimi/sketches/S1yvlBeix)
+      * Mapping Kinect Data
+         * [Defining Circles](http://alpha.editor.p5js.org/mimi/sketches/S1yvlBeix)
+         * [Defining Circles with Avg Pos](http://alpha.editor.p5js.org/mimi/sketches/H162g7One)
+         * [Detecting if Body is inside Circle](http://alpha.editor.p5js.org/mimi/sketches/r1oUeQ_3e)
+         * [Mapping Distance to Edge of Circle](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
+         * Polygons: [Mouse](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e) | [Kinect Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
+      * [8 ways to map mouseX to volume](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
 
 ***
 
