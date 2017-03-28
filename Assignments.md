@@ -1,15 +1,5 @@
 # Current Assignment
-## Week 7: Documentation
-   * Post your group's notes and documentation from class below.
-      * Manning, Stephanie, [Ji](http://www.jiyoungchun.com/2017/03/23/sense-me-move-me-body-architecture-and-body-texture/), Akmyrat
-      * Chloe, [Jade](http://www.jingfei-lin.com/2017/03/26/body-re-architecture-and-texture/), Corbin
-      * [Elizabeth](http://www.elizabethwhiteitp.com/sense-me-move-me/), [Tiri](http://xxx.tiri.xxx/sense-me-move-me-kinect-user-test/), Sebastian
-      * [Danni](http://www.dannihuang.com/2017/03/26/sense-me-move-me-week-8/), [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/), [Qiao](http://www.yuqiaoq.com/2017/03/27/smmm_-body-architecture/)
-   * Complete up to and including Section 2.3 of the Workbook on 2D Spaces. (Don't do Terrains yet.)
-   * Links from Class
-      * [Perception Neuron](https://neuronmocap.com/)
-      * [Rokoko Smartsuit](https://www.rokoko.com) (alternative to Perception Neuron)
-      * [Notch](https://wearnotch.com/) (mocap suit using mobile-device)
+
 
 
 ***
@@ -119,3 +109,15 @@
       * [Demo of Kinect SDK](https://www.youtube.com/watch?v=ziXflemQr3A)
       * [Explanation of Time-of-flight Depth Sensor](http://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
       * [Videos from BAM Teknopolis](https://photos.google.com/share/AF1QipMpVICkZhxqbVj7GsyK1ompRBhIWCcVI-eno_8DPraFFfIir100LrdSVdBGcF-pMg?key=VGlwUjJ0cmVubFV1SEQxeEdlT3hCVDNFUDhwX0FR)
+
+## Week 7: Documentation
+   * Post your group's notes and documentation from class below.
+      * Manning, Stephanie, [Ji](http://www.jiyoungchun.com/2017/03/23/sense-me-move-me-body-architecture-and-body-texture/), Akmyrat
+      * Chloe, [Jade](http://www.jingfei-lin.com/2017/03/26/body-re-architecture-and-texture/), Corbin
+      * [Elizabeth](http://www.elizabethwhiteitp.com/sense-me-move-me/), [Tiri](http://xxx.tiri.xxx/sense-me-move-me-kinect-user-test/), Sebastian
+      * [Danni](http://www.dannihuang.com/2017/03/26/sense-me-move-me-week-8/), [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/), [Qiao](http://www.yuqiaoq.com/2017/03/27/smmm_-body-architecture/)
+   * Complete up to and including Section 2.3 of the Workbook on 2D Spaces. (Don't do Terrains yet.)
+   * Links from Class
+      * [Perception Neuron](https://neuronmocap.com/)
+      * [Rokoko Smartsuit](https://www.rokoko.com) (alternative to Perception Neuron)
+      * [Notch](https://wearnotch.com/) (mocap suit using mobile-device)
