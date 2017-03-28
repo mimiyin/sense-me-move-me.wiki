@@ -4,9 +4,10 @@
    * Assignment:
       * Complete the rest of Chapter 3 of the Workbook
       * Start thinking about your final project. Who do you want to work with?
-      * Design a 2D space for your final project. Diagram it. Post a link to your design below. 
+      * Design a 2D space for your final project. Diagram it. Post a link below. 
          * Think about the parameters of space. (Proportion, scale, positive/negative space, etc.)
          * Think about the liminal space.
+         * How will it change? How do you expect people to interact with it?
          * Think about what feelings you want the space to evoke/provoke in your audience.     
          * (Each person should design a space even if you're working in a group.)
       
