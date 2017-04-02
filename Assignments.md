@@ -22,7 +22,7 @@
       * Jade
       * David
       * Manning
-      * [Nouf] (http://www.noufaljo.com/?cat=34)
+      * [Nouf](http://www.noufaljo.com/?cat=34)
       * Sebastian
       * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
       * Tiri
