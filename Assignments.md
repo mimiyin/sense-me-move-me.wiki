@@ -24,7 +24,7 @@
       * Manning
       * Nouf
       * Sebastian
-      * [Stephanie] (http://anotheridea.co/2017/04/02/bodies-in-space/)
+      * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
       * Tiri
       * Yuhan
       * Qiao
