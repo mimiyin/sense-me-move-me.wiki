@@ -26,7 +26,7 @@
       * Sebastian
       * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
       * Tiri
-      * Yuhan
+      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
       * Qiao
    * Links from Class:
       * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
