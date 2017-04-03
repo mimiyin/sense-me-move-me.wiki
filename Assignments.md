@@ -14,7 +14,7 @@
       * Adi
       * Akmyrat
       * Chloe
-      * Corbin [MIRRORS] (http://stevejr.net/limspace.jpg)
+      * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
       * Daniella
       * Danni
       * Elizabeth
