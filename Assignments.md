@@ -16,7 +16,7 @@
       * Chloe
       * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
       * Daniella
-      * Danni
+      * [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/)
       * Elizabeth
       * Ji
       * Jade
