@@ -14,7 +14,7 @@
       * Adi
       * Akmyrat
       * Chloe
-      * Corbin
+      * Corbin (http://stevejr.net/limspace.jpg)
       * Daniella
       * Danni
       * Elizabeth
