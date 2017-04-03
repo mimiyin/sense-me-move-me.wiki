@@ -25,7 +25,7 @@
       * [Nouf](http://www.noufaljo.com/?cat=34)
       * Sebastian
       * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
-      * Tiri
+      * [Tiri](http://xxx.tiri.xxx/sense-me-move-me-final-sketch1/)
       * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
       * Qiao
    * Links from Class:
