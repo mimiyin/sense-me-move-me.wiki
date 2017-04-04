@@ -1,16 +1,16 @@
 #### Prepare a 5 minute presentation for next week that answers the following questions:
-   1. Title
-   2. 1 sentence describing your high-level concept.
-   3. Describe what you would like the audience to take away from your piece.
-   4. Logistics:
+### 1. Title
+### 2. 1 sentence describing your high-level concept.
+### 3. Describe what you would like the audience to take away from your piece.
+### 4. Logistics:
       * Performance? or Installation?
       * 1 person at a time? or Multi-User.
-   5. How do you want people to move? (Diagrams helpful!)
-   6. Representation
+### 5. How do you want people to move? (Diagrams helpful!)
+### 6. Representation
       * What space do your bodies inhabit? How will you define it? 
       * Will you represent the body? If so, how?
       * Will you represent the pathways of movement? If so, how?
-   7. Rules of Interaction
+### 7. Rules of Interaction
       * How does position affect pathways/body/space?
       * How do the dynamics of movement (speed, acceleration) affect pathways/body/space?
       * If you are doing multiple bodies, how do they relate to each other?
