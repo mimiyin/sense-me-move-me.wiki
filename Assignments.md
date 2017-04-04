@@ -1,7 +1,7 @@
 # Current Assignment
 
 ## Week 9: Terrains + Final Project Proposals
-   * Review the [list of project ideas](https://docs.google.com/a/nyu.edu/spreadsheets/d/1WaFW-3l0e_PlolZo1wKv8zAbc1jWa2eOyjyyL_oFubI/edit?usp=sharing). Find collaborators!
+   * Review the list of ideas I sent out via email. Find collaborators!
    * Prepare a 5 minute presentation for next week that answers the following questions:
       1. Title
       2. 1 sentence describing your high-level concept.
@@ -21,9 +21,9 @@
 	 - What happens when people leave the sensing space?
    * You don’t need to have all of these elements in your project. But it should be a choice to ignore some of these parameters.
    * Artifacts to Create
-      * Diagrams, diagrams, diagrams!
+      * Code! Code! Code! Design your rules of interaction with the mouse.
+      * Diagrams! Diagrams! Diagrams!
       * Sound samples, images, video.
-      * Code to test different rules of interaction.
    * Post a link to your presentation below:
       * Adi
       * Akmyrat
