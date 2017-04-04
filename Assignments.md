@@ -28,20 +28,19 @@
       * Adi
       * Akmyrat
       * Chloe
-      * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
+      * Corbin
       * Daniella
-      * [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/)
+      * Danni + Qiao
       * Elizabeth
       * Ji
       * Jade
       * David
       * Manning
-      * [Nouf](http://www.noufaljo.com/?cat=34)
+      * Nouf
       * Sebastian
-      * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
-      * [Tiri](http://xxx.tiri.xxx/sense-me-move-me-final-sketch1/)
-      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
-      * Qiao
+      * Stephanie
+      * Tiri
+      * Yuhan
 
 ### Week 9 Links from Class
    * [Easing + Decay](http://alpha.editor.p5js.org/mimi/sketches/HJur3P7tl)
