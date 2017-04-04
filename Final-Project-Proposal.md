@@ -18,6 +18,6 @@
 
 You don’t need to have all of these elements in your project. But it should be a choice to ignore some of these parameters.
    * Artifacts to Create
-      * Code! Code! Code! Design your rules of interaction with the mouse.
-      * Diagrams! Diagrams! Diagrams!
+      * Code: Design your rules of interaction with the mouse.
+      * Diagrams
       * Sound samples, images, video.
