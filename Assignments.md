@@ -1,48 +1,34 @@
 # Current Assignment
 
-## Week 8: 2D Space
-   * Assignment:
-      * Complete the rest of Chapter 3 of the Workbook
-      * Start thinking about your final project. Who do you want to work with?
-      * Design a 2D space for your final project. Diagram it. Post a link below. 
-         * Think about the parameters of space. (Proportion, scale, positive/negative space, etc.)
-         * Think about the liminal space.
-         * How will it change? How do you expect people to interact with it?
-         * Think about what feelings you want the space to evoke/provoke in your audience.     
-         * (Each person should design a space even if you're working in a group.)
-   * Post a link to your design
-      * Adi
-      * Akmyrat
-      * Chloe
-      * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
-      * Daniella
-      * [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/)
-      * Elizabeth
-      * Ji
-      * Jade
-      * David
-      * Manning
-      * [Nouf](http://www.noufaljo.com/?cat=34)
-      * Sebastian
-      * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
-      * [Tiri](http://xxx.tiri.xxx/sense-me-move-me-final-sketch1/)
-      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
-      * Qiao
-   * Links from Class:
-      * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
-      * [Changing Divisions of Space](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
-      * [Growing Circle](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
-      * Additional Examples we didn't try:
-         * [Moving Bisection](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
-         * [Moving Trisection](http://alpha.editor.p5js.org/mimi/sketches/rycu4bDoe)
-         * [Rotating Triangle](http://alpha.editor.p5js.org/mimi/sketches/S1yvlBeix)
-      * Mapping Kinect Data
-         * [Defining Circles](http://alpha.editor.p5js.org/mimi/sketches/S1yvlBeix)
-         * [Defining Circles with Avg Pos](http://alpha.editor.p5js.org/mimi/sketches/H162g7One)
-         * [Detecting if Body is inside Circle](http://alpha.editor.p5js.org/mimi/sketches/r1oUeQ_3e)
-         * [Mapping Distance to Edge of Circle](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
-         * Polygons: [Mouse](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e) | [Kinect Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
-      * [8 ways to map mouseX to volume](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+## Week 9: Terrains + Final Project Proposals
+   * Review the [list of project ideas](https://docs.google.com/a/nyu.edu/spreadsheets/d/1WaFW-3l0e_PlolZo1wKv8zAbc1jWa2eOyjyyL_oFubI/edit?usp=sharing)
+   * Prepare a 5 minute presentation for next week that answers the following questions:
+      1. Title
+      2. 1 sentence describing your high-level concept.
+      3. Audience takeaways: 3 words to describe what you would like the audience to take away from your piece.
+      4. Logistics:
+	   - Performance? or Installation?
+	   - 1 person at a time? or Multi-User.
+      5. How do you want people to move? (Diagrams helpful!)
+      6. Representation
+         - What space do your bodies inhabit? How will you define it? 
+	 - Will you represent the body? If so, how?
+	 - Will you represent the pathways of movement? If so, how?
+      7. Rules of Interaction
+	 - How does position affect pathways/body/space?
+	 - How do the dynamics of movement (speed, acceleration) affect pathways/body/space?
+	 - If you are doing multiple bodies, how do they relate to each other?
+	 - What happens when people leave the sensing space?
+   * You don’t need to have all of these elements in your project. But it should be a choice to ignore some of these parameters.
+   * Artifacts to Create
+      * Diagrams, diagrams, diagrams!
+      * Sound samples, images, video.
+      * Code to test different rules of interaction.
+   * Post a link to your presentation below:
+      * 
+
+
+
 
 ***
 
@@ -163,3 +149,47 @@
       * [Perception Neuron](https://neuronmocap.com/)
       * [Rokoko Smartsuit](https://www.rokoko.com) (alternative to Perception Neuron)
       * [Notch](https://wearnotch.com/) (mocap suit using mobile-device)
+
+## Week 8: 2D Space
+   * Assignment:
+      * Complete the rest of Chapter 3 of the Workbook
+      * Start thinking about your final project. Who do you want to work with?
+      * Design a 2D space for your final project. Diagram it. Post a link below. 
+         * Think about the parameters of space. (Proportion, scale, positive/negative space, etc.)
+         * Think about the liminal space.
+         * How will it change? How do you expect people to interact with it?
+         * Think about what feelings you want the space to evoke/provoke in your audience.     
+         * (Each person should design a space even if you're working in a group.)
+   * Post a link to your design
+      * Adi
+      * Akmyrat
+      * Chloe
+      * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
+      * Daniella
+      * [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/)
+      * Elizabeth
+      * Ji
+      * Jade
+      * David
+      * Manning
+      * [Nouf](http://www.noufaljo.com/?cat=34)
+      * Sebastian
+      * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
+      * [Tiri](http://xxx.tiri.xxx/sense-me-move-me-final-sketch1/)
+      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
+      * Qiao
+   * Links from Class:
+      * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
+      * [Changing Divisions of Space](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+      * [Growing Circle](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+      * Additional Examples we didn't try:
+         * [Moving Bisection](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+         * [Moving Trisection](http://alpha.editor.p5js.org/mimi/sketches/rycu4bDoe)
+         * [Rotating Triangle](http://alpha.editor.p5js.org/mimi/sketches/S1yvlBeix)
+      * Mapping Kinect Data
+         * [Defining Circles](http://alpha.editor.p5js.org/mimi/sketches/S1yvlBeix)
+         * [Defining Circles with Avg Pos](http://alpha.editor.p5js.org/mimi/sketches/H162g7One)
+         * [Detecting if Body is inside Circle](http://alpha.editor.p5js.org/mimi/sketches/r1oUeQ_3e)
+         * [Mapping Distance to Edge of Circle](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
+         * Polygons: [Mouse](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e) | [Kinect Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
+      * [8 ways to map mouseX to volume](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
