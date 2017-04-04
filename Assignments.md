@@ -25,7 +25,23 @@
       * Sound samples, images, video.
       * Code to test different rules of interaction.
    * Post a link to your presentation below:
-      * 
+      * Adi
+      * Akmyrat
+      * Chloe
+      * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
+      * Daniella
+      * [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/)
+      * Elizabeth
+      * Ji
+      * Jade
+      * David
+      * Manning
+      * [Nouf](http://www.noufaljo.com/?cat=34)
+      * Sebastian
+      * [Stephanie](http://anotheridea.co/2017/04/02/bodies-in-space/)
+      * [Tiri](http://xxx.tiri.xxx/sense-me-move-me-final-sketch1/)
+      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
+      * Qiao
 
 
 
