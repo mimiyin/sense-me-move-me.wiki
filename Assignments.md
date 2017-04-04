@@ -1,7 +1,7 @@
 # Current Assignment
 
 ## Week 9: Terrains + Final Project Proposals
-   * Review the [list of project ideas](https://docs.google.com/a/nyu.edu/spreadsheets/d/1WaFW-3l0e_PlolZo1wKv8zAbc1jWa2eOyjyyL_oFubI/edit?usp=sharing)
+   * Review the [list of project ideas](https://docs.google.com/a/nyu.edu/spreadsheets/d/1WaFW-3l0e_PlolZo1wKv8zAbc1jWa2eOyjyyL_oFubI/edit?usp=sharing). Find collaborators!
    * Prepare a 5 minute presentation for next week that answers the following questions:
       1. Title
       2. 1 sentence describing your high-level concept.
