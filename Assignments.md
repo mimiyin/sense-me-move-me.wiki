@@ -43,6 +43,11 @@
       * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
       * Qiao
 
+### Week 9 Links from Class
+   * [Easing + Decay](http://alpha.editor.p5js.org/mimi/sketches/HJur3P7tl)
+   * [2D Soundscape](http://alpha.editor.p5js.org/mimi/sketches/SkxUwSGtx)
+   * [Capturing speed + accel with kinect](http://alpha.editor.p5js.org/mimi/sketches/Sy4oG7_3x)
+   * [Grid and Mesh Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/03_space/Terrains)
 
 
 
