@@ -1,7 +1,7 @@
 #### Prepare a 5 minute presentation for next week that answers the following questions:
    1. Title
    2. 1 sentence describing your high-level concept.
-   3. Audience takeaways: 3 words to describe what you would like the audience to take away from your piece.
+   3. Describe what you would like the audience to take away from your piece.
    4. Logistics:
       * Performance? or Installation?
       * 1 person at a time? or Multi-User.
