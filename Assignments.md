@@ -164,7 +164,7 @@
       * Akmyrat
       * Chloe
       * Corbin [MIRRORS](http://stevejr.net/limspace.jpg)
-      * Daniella
+      * [Daniella](http://www.0oda.com/experiments/)
       * [Danni](http://www.dannihuang.com/category/itp/sense-me-move-me/)
       * Elizabeth
       * Ji
