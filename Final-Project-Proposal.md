@@ -11,6 +11,7 @@
       * Will you represent the body? If so, how?
       * Will you represent the pathways of movement? If so, how?
 ### 7. Rules of Interaction
+      * What will you track? Which joints? Contour? Blobs? Face? Hands?
       * How does position affect pathways/body/space?
       * How do the dynamics of movement (speed, acceleration) affect pathways/body/space?
       * If you are doing multiple bodies, how do they relate to each other?
