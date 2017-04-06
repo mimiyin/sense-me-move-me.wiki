@@ -181,7 +181,6 @@
       * [Paintings by Kazimir Malevich](https://drive.google.com/drive/folders/0B_lnhZP0dCt8ek8wbVRzM18wcnM?usp=sharing)
       * [Changing Divisions of Space](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
       * [Growing Circle](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
-      * [Polygon](http://alpha.editor.p5js.org/mimi/sketches/HyvX0CGhx)
       * Additional Examples we didn't try:
          * [Moving Bisection](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
          * [Moving Trisection](http://alpha.editor.p5js.org/mimi/sketches/rycu4bDoe)
