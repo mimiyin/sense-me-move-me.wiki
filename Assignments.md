@@ -190,5 +190,5 @@
          * [Defining Circles with Avg Pos](http://alpha.editor.p5js.org/mimi/sketches/H162g7One)
          * [Detecting if Body is inside Circle](http://alpha.editor.p5js.org/mimi/sketches/r1oUeQ_3e)
          * [Mapping Distance to Edge of Circle](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
-         * Polygons: [Mouse](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e) | [Kinect Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
+         * Polygons: [Mouse](http://alpha.editor.p5js.org/mimi/sketches/HyvX0CGhx) | [Kinect Skeletons](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
       * [8 ways to map mouseX to volume](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
