@@ -7,7 +7,7 @@
       * Adi
       * Akmyrat
       * Chloe
-      * Corbin
+      * [Corbin](http://stevejr.net/somespringbeneath/somespringbeneath.html)
       * Daniella
       * Danni + Qiao
       * Elizabeth
