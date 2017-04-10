@@ -18,7 +18,7 @@
       * Nouf
       * Sebastian
       * Stephanie
-      * Tiri
+      * [Tiri + Mint + Seb] (http://xxx.tiri.xxx/sense-me-move-me-final-sketch/)
       * Yuhan
 
 ### Week 9 Links from Class
