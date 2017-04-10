@@ -17,7 +17,7 @@
       * Manning
       * Nouf
       * Sebastian
-      * Stephanie
+      * [Stephanie](http://anotheridea.co/2017/04/10/our-many-bodies-in-space/)
       * [Tiri + Mint + Seb](http://xxx.tiri.xxx/sense-me-move-me-final-sketch/)
       * Yuhan
 
