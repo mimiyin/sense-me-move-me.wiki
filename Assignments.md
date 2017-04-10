@@ -19,7 +19,7 @@
       * Sebastian
       * [Stephanie](http://anotheridea.co/2017/04/10/our-many-bodies-in-space/)
       * [Tiri + Mint + Seb](http://xxx.tiri.xxx/sense-me-move-me-final-sketch/)
-      * Yuhan
+      * ［Yuhan］（http://www.yuhanzhang.com/sense-me-move-me/）
 
 ### Week 9 Links from Class
    * [Easing + Decay](http://alpha.editor.p5js.org/mimi/sketches/HJur3P7tl)
