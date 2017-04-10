@@ -8,7 +8,7 @@
       * Akmyrat
       * Chloe
       * [Corbin](http://stevejr.net/somespringbeneath/somespringbeneath.html)
-      * [Daniella](http://www.0oda.com/experiments/) 
+      * [Daniella](http://www.0oda.com/proposal/) 
       * Danni + Qiao
       * Elizabeth
       * Ji
