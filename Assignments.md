@@ -11,10 +11,9 @@
       * [Daniella](http://www.0oda.com/proposal/) 
       * Danni + Qiao
       * Elizabeth
-      * Ji
       * Jade
       * David
-      * Manning
+      * Manning + Ji
       * Nouf
       * Sebastian
       * [Stephanie](http://anotheridea.co/2017/04/10/our-many-bodies-in-space/)
