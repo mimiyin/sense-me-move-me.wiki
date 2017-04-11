@@ -15,7 +15,6 @@
       * David
       * Manning + Ji
       * Nouf
-      * Sebastian
       * [Stephanie](http://anotheridea.co/2017/04/10/our-many-bodies-in-space/)
       * [Tiri + Mint + Seb](http://xxx.tiri.xxx/sense-me-move-me-final-sketch/) , [link to code](https://github.com/Tiriree/SMMM_360skeleton)
       * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
