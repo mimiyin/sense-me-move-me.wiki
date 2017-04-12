@@ -11,7 +11,7 @@
       * [Daniella](http://www.0oda.com/proposal/) 
       * Danni + Qiao
       * Elizabeth
-      * Jade
+      * [Jade](http://www.jingfei-lin.com/2017/04/10/final-proposal-moving-wallpaper/)
       * David
       * Manning + Ji
       * Nouf
