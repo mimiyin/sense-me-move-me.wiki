@@ -1,28 +1,7 @@
 # Current Assignment
-
-## Week 9: Terrains + Final Project Proposals
-   * Review the list of ideas I sent out via email. Find collaborators!
-   * Prepare a 5 minute presentation. [See guidelines.](https://github.com/mimiyin/sense-me-move-me/wiki/Final-Project-Proposal)
-   * Post a link to your presentation below:
-      * Adi
-      * Akmyrat
-      * Chloe
-      * [Corbin](http://stevejr.net/somespringbeneath/somespringbeneath.html)
-      * [Daniella](http://www.0oda.com/proposal/) 
-      * Danni + Qiao
-      * Elizabeth
-      * [Jade](http://www.jingfei-lin.com/2017/04/10/final-proposal-moving-wallpaper/)
-      * David
-      * Manning + Ji
-      * Nouf
-      * [Stephanie](http://anotheridea.co/2017/04/10/our-many-bodies-in-space/)
-      * [Tiri + Mint + Seb](http://xxx.tiri.xxx/sense-me-move-me-final-sketch/) , [link to code](https://github.com/Tiriree/SMMM_360skeleton)
-      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
-### Week 9 Links from Class
-   * [Easing + Decay](http://alpha.editor.p5js.org/mimi/sketches/HJur3P7tl)
-   * [2D Soundscape](http://alpha.editor.p5js.org/mimi/sketches/SkxUwSGtx)
-   * [Capturing speed + accel with kinect](http://alpha.editor.p5js.org/mimi/sketches/Sy4oG7_3x)
-   * [Grid and Mesh Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/03_space/Terrains)
+## Final Project Documentation
+   * The Cleaning Piece
+      * [Website](https://thecleaningpiece.tumblr.com/) | [Post-mortem](https://docs.google.com/document/d/11qagzgVJQUobMG-IX95zl7NfiA2blCQcMlKiMj6W3LY/edit) | [Sebastian](http://www.adorevolution.com/itp/2017/4/23/controlling-360-environment) | [Tiri](http://xxx.tiri.xxx/the-cleaning-piece-2017/) | [Mint](http://www.worayalab.com/light/2017/4/23/the-cleaning-piece)
 
 
 
@@ -189,3 +168,27 @@
          * [Mapping Distance to Edge of Circle](http://alpha.editor.p5js.org/mimi/sketches/Bkyf17u3e)
          * Polygons: [Mouse](http://alpha.editor.p5js.org/mimi/sketches/HyvX0CGhx) | [Kinect Skeletons](http://alpha.editor.p5js.org/mimi/sketches/rJKv-Q_3x)
       * [8 ways to map mouseX to volume](http://alpha.editor.p5js.org/mimi/sketches/Hk047rfte)
+
+## Week 9: Terrains + Final Project Proposals
+   * Review the list of ideas I sent out via email. Find collaborators!
+   * Prepare a 5 minute presentation. [See guidelines.](https://github.com/mimiyin/sense-me-move-me/wiki/Final-Project-Proposal)
+   * Post a link to your presentation below:
+      * Adi
+      * Akmyrat
+      * Chloe
+      * [Corbin](http://stevejr.net/somespringbeneath/somespringbeneath.html)
+      * [Daniella](http://www.0oda.com/proposal/) 
+      * Danni + Qiao
+      * Elizabeth
+      * [Jade](http://www.jingfei-lin.com/2017/04/10/final-proposal-moving-wallpaper/)
+      * David
+      * Manning + Ji
+      * Nouf
+      * [Stephanie](http://anotheridea.co/2017/04/10/our-many-bodies-in-space/)
+      * [Tiri + Mint + Seb](http://xxx.tiri.xxx/sense-me-move-me-final-sketch/) , [link to code](https://github.com/Tiriree/SMMM_360skeleton)
+      * [Yuhan](http://www.yuhanzhang.com/sense-me-move-me/)
+### Week 9 Links from Class
+   * [Easing + Decay](http://alpha.editor.p5js.org/mimi/sketches/HJur3P7tl)
+   * [2D Soundscape](http://alpha.editor.p5js.org/mimi/sketches/SkxUwSGtx)
+   * [Capturing speed + accel with kinect](http://alpha.editor.p5js.org/mimi/sketches/Sy4oG7_3x)
+   * [Grid and Mesh Examples](https://github.com/mimiyin/sense-me-move-me/tree/master/03_space/Terrains)
